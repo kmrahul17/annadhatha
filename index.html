@@ -1,0 +1,283 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Annadhatha is an AI-powered agricultural companion helping farmers make smarter crop decisions.">
+  <title>Annadhatha | AI for Agriculture</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8faf7;
+      color: #24352a;
+      line-height: 1.7;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 8%;
+      background: #fff;
+      border-bottom: 1px solid #e5ebe5;
+    }
+
+    .logo {
+      font-size: 23px;
+      font-weight: 800;
+      color: #245b38;
+    }
+
+    nav a {
+      color: #435448;
+      text-decoration: none;
+      margin-left: 22px;
+      font-size: 14px;
+    }
+
+    .hero {
+      background: #173d2a;
+      color: white;
+      padding: 90px 8%;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 50px;
+      align-items: center;
+    }
+
+    .tag {
+      color: #b8e0a9;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 12px;
+      font-weight: bold;
+    }
+
+    h1 {
+      font-size: clamp(38px, 5vw, 62px);
+      line-height: 1.15;
+      margin: 20px 0;
+    }
+
+    .hero p {
+      color: #d5e5d8;
+      max-width: 550px;
+      font-size: 17px;
+    }
+
+    .hero img {
+      width: 100%;
+      height: 340px;
+      object-fit: cover;
+      border-radius: 18px;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 28px;
+      padding: 13px 24px;
+      background: #c8e7b6;
+      color: #173d2a;
+      border-radius: 7px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section { padding: 75px 8%; }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .section-title h2 {
+      font-size: 32px;
+      color: #204b31;
+      margin-bottom: 10px;
+    }
+
+    .section-title p { color: #6b786e; }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .feature {
+      background: white;
+      padding: 28px;
+      border: 1px solid #e5ebe5;
+      border-radius: 12px;
+    }
+
+    .feature .icon { font-size: 27px; }
+
+    .feature h3 {
+      margin: 12px 0 7px;
+      color: #245b38;
+    }
+
+    .feature p { color: #68756b; font-size: 14px; }
+
+    .workflow {
+      background: #edf3eb;
+      text-align: center;
+    }
+
+    .workflow img {
+      width: 100%;
+      max-width: 850px;
+      margin-top: 25px;
+      border-radius: 12px;
+      border: 1px solid #dce6da;
+    }
+
+    .focus {
+      background: #173d2a;
+      color: white;
+      text-align: center;
+    }
+
+    .focus h2 { font-size: 32px; margin-bottom: 15px; }
+    .focus p { max-width: 700px; margin: auto; color: #d5e5d8; }
+
+    footer {
+      text-align: center;
+      padding: 28px;
+      color: #718075;
+      font-size: 13px;
+    }
+
+    @media (max-width: 700px) {
+      nav { padding: 17px 5%; }
+      nav a { margin-left: 10px; font-size: 12px; }
+      .hero { grid-template-columns: 1fr; padding: 65px 6%; }
+      .hero img { height: 240px; }
+      section { padding: 55px 6%; }
+      .features { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <div class="logo">🌾 Annadhatha</div>
+    <div>
+      <a href="#about">About</a>
+      <a href="#features">Features</a>
+      <a href="#workflow">Workflow</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div>
+      <div class="tag">AI for Agriculture</div>
+      <h1>AI for the hands that feed the nation.</h1>
+      <p>
+        An AI-powered agricultural companion helping farmers
+        understand crop conditions, access practical guidance
+        and make more informed farming decisions.
+      </p>
+      <a class="button" href="#about">Discover Annadhatha →</a>
+    </div>
+
+    <img
+      src="https://images.unsplash.com/photo-1530507629858-e4977d30e9e0?w=1000"
+      alt="Green agricultural landscape">
+  </header>
+
+  <section id="about">
+    <div class="section-title">
+      <h2>Technology that understands the field.</h2>
+      <p>Making useful agricultural intelligence more accessible.</p>
+    </div>
+
+    <p style="max-width:800px; margin:auto; text-align:center;">
+      Farmers make critical decisions every day about crop health,
+      weather, crop protection and harvesting. Annadhatha aims to
+      bring AI-powered assistance directly to the field through a
+      smartphone. Farmers can capture crop photographs, ask
+      questions in their local language and receive understandable,
+      context-aware guidance.
+    </p>
+  </section>
+
+  <section id="features">
+    <div class="section-title">
+      <h2>What Annadhatha aims to do</h2>
+      <p>Four capabilities designed around farmers' everyday needs.</p>
+    </div>
+
+    <div class="features">
+      <div class="feature">
+        <div class="icon">📸</div>
+        <h3>AI Crop Analysis</h3>
+        <p>Analyse crop photographs to identify supported visible
+        symptoms and possible pest or disease indicators.</p>
+      </div>
+
+      <div class="feature">
+        <div class="icon">🎙️</div>
+        <h3>Voice-first Assistance</h3>
+        <p>Ask farming questions through voice or text in supported
+        regional languages.</p>
+      </div>
+
+      <div class="feature">
+        <div class="icon">🌦️</div>
+        <h3>Weather-aware Guidance</h3>
+        <p>Combine location and relevant weather context to provide
+        more informed farming suggestions.</p>
+      </div>
+
+      <div class="feature">
+        <div class="icon">🌾</div>
+        <h3>HarvestWindow</h3>
+        <p>Track crop development through repeated photographs and
+        estimate a potential harvest period.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="workflow" id="workflow">
+    <div class="section-title">
+      <h2>How Annadhatha works</h2>
+      <p>From a field photograph to practical next steps.</p>
+    </div>
+
+    <img src="assets/workflow.png"
+         alt="Annadhatha proposed workflow">
+  </section>
+
+  <section class="focus">
+    <h2>Starting with Paddy.</h2>
+    <p>
+      Our initial prototype will focus on paddy cultivation,
+      exploring crop image analysis, contextual guidance and
+      maturity tracking before expanding to additional crops.
+    </p>
+  </section>
+
+  <footer>
+    <p>Annadhatha · AI for the hands that feed the nation.</p>
+    <p>Early-stage project concept · Built for iQOO Builders Cup</p>
+    <p>
+      <a href="https://github.com/kmrahul17/annadhatha"
+         style="color:#245b38;">Explore the GitHub repository</a>
+    </p>
+  </footer>
+
+</body>
+</html>
